@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        .Menu{
+            width: 100%;
+            height: 100px;
+            border: thick solid red;
+            display: flex;
+            align-content: left;
+        }
+        .Naver{
+            display: flex;
+            width: 80%;
+            margin: auto;
+            justify-content: center;
+            text-align: center;
+            gap: 30px;
+        }
+
+        .beyond {
+            width: 100%;
+            border: 1px solid #000059;
+            /* height: 100vh; */
+            background-image: linear-gradient(90deg, #000059 25%, rgba(41, 36, 102, 0.55) 100%), url("https://edu.sqi.ng/wp-content/uploads/2024/08/sqi-matriculating-students.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            padding-bottom: 80px;
+            position: relative;
+        }
+
+        .beyondChild {
+            width: 80%;
+            /* border: thin solid black; */
+            margin: 100px auto;
+            color: white;
+            font-family: sans-serif;
+            line-height: 1.8;
+            font-weight: 600;
+
+
+        }
+
+        .beyondChild h1 {
+            font-size: 70px;
+            line-height: 1.2;
+            width: 60%;
+            /* border: thin solid yellow; */
+        }
+
+        .beyondChild p {
+            font-size: 30px;
+            margin-block: 20px;
+        }
+
+        .beyondChild button {
+            font-weight: 600;
+            display: block;
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 0;
+            border-radius: 30px;
+
+        }
+
+        .nd {
+            width: 80%;
+            /* border: thin solid orangered; */
+            display: flex;
+            color: white;
+
+        }
+
+        .nd div {
+            padding: 30px;
+            background-color: #2A2F31;
+            width: 50%;
+            font-size: 18px;
+            font-family: sans-serif;
+            line-height: 1.5;
+        }
+
+        .nd div:nth-child(1) {
+            color: black;
+            background-color: #B1CCDD;
+            border-top-left-radius: 20px;
+        }
+
+        .outcast {
+            width: 20%;
+            margin-left: 2px;
+            background-color: #2A2F31;
+            /* border: thick solid green; */
+
+        }
+
+        .parentNd {
+            display: flex;
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            width: 60%;
+        }
+
+        .below {
+            display: flex;
+            /* position: relative; */
+            right: 0;
+            bottom: 0;
+            width: 100%;
+        }
+
+        .below div:nth-child(1) {
+            /* border: thick solid blue; */
+            width: 40%;
+
+
+        }
+
+        .Cd {
+            width: 100%;
+            border-bottom-right-radius: 30px;
+        }
+
+        .bass {
+            width: 40%;
+            padding-left: 5%;
+            padding-top: 5%;
+            /* border: thick solid rgb(71, 6, 6); */
+            border-top-right-radius: 30px;
+            background-color: white;
+
+        }
+
+        .below {
+            background-color: #2A2F31;
+        }
+
+        .Outcase2 {
+            width: 20%;
+            background-color: #2A2F31;
+
+        }
+
+        .bass h2 {
+            width: 80%;
+            /* font-size: 600px; */
+
+        }
+
+        .bass p {
+            width: 90%;
+            font-size: 14px;
+            padding-top: 12px;
+        }
+
+        .baseline {
+            width: 100%;
+            text-align: center;
+            padding-top: 50px;
+            /* justify-content: center;  */
+            align-items: center;
+            content: center;
+
+        }
+
+        .Courses {
+            width: 80%;
+            display: flex;
+            justify-content: center;
+            /* centers the 3 boxes horizontally */
+            gap: 20px;
+            /* adds space between boxes */
+            flex-wrap: wrap;
+            /* makes it responsive */
+            margin: 0 auto;
+            /* centers the container itself */
+            max-width: 1200px;
+            margin-top: 50px;
+
+        }
+
+        .course1 {
+            width: 30%;
+            border-radius: 15px;
+            border: thin solid rgb(0, 0, 0);
+            overflow: hidden;
+            
+        }
+
+        .course1  p{
+            text-align: left;
+            padding: 10px;
+        }
+
+        .course2 {
+            width: 30%;
+            border: thin solid rgb(0, 0, 0);
+           
+            border-radius: 15px;
+            overflow: hidden;
+
+        }
+
+        .course3 {
+            width: 30%;
+            border: thin solid rgb(0, 0, 0);
+      
+            border-radius: 15px;
+            overflow: hidden;
+
+        }
+
+        .Choose {
+            background-color: #000059;
+            margin-top: 50px;
+            display: flex;
+            /* gap: 20px; */
+            height: auto;
+            align-items: center;
+            /* padding-left: 10%; */
+            justify-content: center;
+
+        }
+
+        .SQI {
+            width: 40%;
+            background-color: rgb(224, 153, 0);
+            margin: 80px 40px 80px;
+            color: rgb(255, 255, 255);
+            line-height: 40px;
+            padding: 35px;
+            height: auto;
+            padding-bottom: 100px;
+
+        }
+
+        .Sep {
+            width: 40%;
+            color: aliceblue;
+            margin-top: 50px;
+            margin-bottom: 50px;
+
+
+        }
+
+        .Skills {
+            padding: 20px;
+        }
+
+        .Certificate {
+            padding: 20px;
+        }
+
+        .Job {
+            padding: 20px
+        }
+
+        .Eligibility {
+            color: #2A2F31;
+            width: 80%;
+            border: thick solid red;
+            /* margin-left: 10%; */
+            padding: 30px;
+            line-height: 30px;
+            align-content: center;
+            margin: auto;
+
+        }
+
+        .Eligibility h1 {
+            color: rgb(0, 0, 89);
+            padding-top: 10px;
+            padding-bottom: 20px;
+            font-size: 40px;
+        }
+
+        .Who {
+            width: 100%;
+            background-color: #d4d6d6;
+            color: #2A2F31;
+        }
+
+        .Who div {
+            width: 80%;
+            border: thick solid red;
+            margin-left: 10%;
+        }
+
+        .Who h1 {
+            font-size: 40px;
+            color: rgb(0, 0, 89);
+            padding: 30px 30px 30px;
+        }
+
+        .Who p {
+            padding: 20px 30px 50px;
+        }
+
+        .Enquiry {
+            width: 80%;
+            margin-left: 10%;
+            line-height: 20px;
+            color: #2A2F31;
+            margin-bottom: 50px;
+        }
+
+        .Enquiry h1 {
+            font-size: 50px;
+            padding: 20px 0px 20px;
+            color: #000059;
+
+        }
+
+        .StandOut {
+            background-color: #d4d6d6;
+        }
+
+        .StandOut div {
+            width: 80%;
+            margin-left: 10%;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 0px 50px;
+            color: #2A2F31;
+
+        }
+
+        .StandOut div h4 {
+            padding-top: 50px;
+            line-height: 30px;
+        }
+
+        .StandOut div h1 {
+            font-size: 50px;
+            color: #000059;
+        }
+
+        .Admission {
+            width: 100%;
+        }
+
+        .Admission div {
+            width: 80%;
+            margin-left: 10%;
+            color: #2A2F31;
+        }
+
+        .Admission h1 {
+            font-size: 50px;
+            padding: 30px 0px 30px;
+            color: #000059;
+        }
+
+        .Admission p {
+            line-height: 20px;
+            padding: 10px 0px 10px;
+        }
+
+        .back {
+            width: 100%;
+            height: 600px;
+            background-color: #000059;
+            display: flex;
+            justify-content: center;
+            justify-items: center;
+        }
+
+        /* .pic1{
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background-color: aliceblue;
+  
+   } */
+        .back div {
+            width: 50%;
+            color: white;
+            margin-top: 5%;
+        }
+
+        @media (max-width:980px) {
+            .nd {
+                flex-direction: column;
+                width: 90%;
+            }
+
+            .nd div {
+                width: 100%;
+                padding: 10px;
+
+            }
+
+            .parentNd {
+                width: 90%;
+
+            }
+
+            .beyondChild h1 {
+                width: 100%;
+                font-size: 30px;
+
+            }
+
+            .outcast {
+                width: 10%;
+            }
+
+            .beyondChild {
+                padding-bottom: 60px;
+            }
+
+
+        }
+    </style>
+
+</head>
+
+<body><div class="Menu">
+    <div>
+       <img src="https://edu.sqi.ng/wp-content/uploads/2019/01/co.jpg" alt="" width="8%">
+       </div>
+    <div class="Naver">
+        <a href="#" class="text-[#000e54] fb-5 font-bold">About</a>
+        <a href="#" class="text-[#000e54] fb-5 font-bold">Programme</a>
+        <a href="#" class="text-[#000e54]  fb-5 font-bold">Admisions</a>
+        <a href="#" class="text-[#000e54]  fb-5 font-bold ">E-Portal</a>
+        <a href="#" class="text-[#000e54]  font-bold ">SQIsholarships</a>
+        <a href="#" class="text-[#000e54]  font-bold ">News</a>
+        <a href="#" class="text-[#000e54] font-bold ">Contact</a>
+        </div>
+        </div>
+        <div class="beyond">
+            <div class="beyondChild">
+                <h1>Beyond Education, Empowering Futures!</h1>
+                <p>Study at SQI College of ICT</p>
+                <button>Admission Requirements</button>
+                <button>2025/2026 Admission</button>
+            </div>
+            <div class="parentNd">
+                <div class="nd">
+                    <div>
+                        <h6><span>✉</span>Our ND Courses</h6>
+                        <p>Checkout our available courses for National Diploma programme.</p>
+                    </div>
+                    <div>
+                        <h6>Admissions & Tuition</h6>
+                        <p>Download our detailed tuition fee breakdown to explore the costs for each course and program.
+                        </p>
+                    </div>
+
+                </div>
+                <div class="outcast"></div>
+            </div>
+
+        </div>
+        <div class="below">
+            <div>
+                <img src="https://sqi.edu.ng/wp-content/uploads/2025/03/sqi-monotechnic-web.jpg" alt="" class="Cd">
+            </div>
+            <div class="bass">
+                <h2>Our students graduate with both the skills and certificate to excel globally!</h2>
+                <p>With the accredited MONOTECHNIC status, SQI now offers a range of industry-relevant ICT based
+                    National Diploma programs with the same practical approach.</p>
+            </div>
+            <div class="Outcase2"></div>
+        </div>
+        <div class="baseline">
+
+            <h1>Available Course</h1>
+            <p>Checkout available courses for National Diploma</p>
+            <div class="Courses">
+                <div class="course1">
+                    <img src="https://sqi.edu.ng/wp-content/uploads/2025/03/computer-science.jpg" alt="" width="100%">
+                    <h2>Computer Science</h2>
+                    <p><strong>Faculty of Engineering and Technology</strong></p>
+                    <p>The Computer Science program provides in-depth knowledge of programming, software development,
+                        data structures, cybersecurity, and artificial intelligence, equipping students with the right
+                        skillset.</p>
+                </div>
+                <div class="course2">
+                    <img src="https://sqi.edu.ng/wp-content/uploads/2025/03/accountancy.jpg" alt="" width="100%">
+                    <h2>Accountancy (with ICT)</h2>
+                    <p> <strong>Faculty of Administration and Technology</strong></p>
+                    <p>Our accountancy program is with ICT, this integrated approach equips students with a strong
+                        foundation in accounting and financial reporting, while leveraging modern digital tools and
+                        technologies.</p>
+                </div>
+                <div class="course3">
+                    <img src="https://sqi.edu.ng/wp-content/uploads/2025/03/bus-admin.jpg" alt="" width="100%">
+                    <h2>Business Administration & Management (with ICT)</h2>
+                    <p><strong>Faculty of Administration and Technology</strong></p>
+                    <p>Our Business Management and Administration program blends ICT with core business principles,
+                        equipping students with both business and tech.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="Choose">
+            <div class="SQI">
+                <h1>Why Choose SQI College of ICT?</h1>
+                <p>At SQI College of ICT, we are dedicated to nurturing the next generation of tech leaders. Our
+                    National Diploma (ND) programs are designed to provide students with the practical skills and
+                    knowledge needed to excel in the rapidly evolving tech industry.</p>
+                <p>With a focus on 80% hands-on training, our students are not only prepared for the job market but also
+                    equipped to secure remote jobs even before graduation.</p>
+            </div>
+            <div class="Sep">
+
+                <div class="Skills">
+                    <img src="https://edu.sqi.ng/wp-content/uploads/2025/03/artificial-intelligence-icon-small-01@2x.png"
+                        alt="" width="40px">
+                    <h2>Get the skills</h2>
+                    <p>SQI integrates quality, convenience, and modern technology into education, bridging the gap
+                        between theory and real-world application</p>
+                </div>
+                <div class="Certificate">
+                    <img src="https://edu.sqi.ng/wp-content/uploads/2025/03/artificial-intelligence-icon-small-03@2x.png"
+                        alt="" width="40px">
+                    <h2>Get the certicate</h2>
+                    <p>The National Diploma (ND) offered at SQI College of ICT is a 2 year approved academic program of
+                        the National Board for Technical Education (NBTE).</p>
+                </div>
+                <div class="Job">
+                    <img src="https://edu.sqi.ng/wp-content/uploads/2025/03/artificial-intelligence-icon-small-05@2x.png"
+                        alt="" width="40px">
+                    <h2>Get the job</h2>
+                    <p>78.5% of our students found secure employment within three months of graduation. Students leave
+                        from learning to getting job roles.</p>
+                </div>
+            </div>
+
+        </div>
+        <div class="Eligibility">
+            <h1>Eligibility</h1>
+            <p>Here are the processes to gain admission to the college’s National Diploma program?</p>
+            <p><strong>STEP 1:</strong> Five (5) Credit Pass at your O’Level <strong>(WAEC/NECO/GCE/NABTEB)</strong>
+                result is required in relevant subjects not more than 2 sittings. <strong>English Language</strong> and
+                <strong>Mathematics</strong> are COMPULSORY.</p>
+            <p> <strong>STEP 2:</strong> Apply through JAMB and choose <strong>“SQI College of ICT” </strong>as your
+                first choice.</p>
+            <p><strong>STEP 3:</strong> A minimum <strong>JAMB score of 120</strong> is required in your UTME.</p>
+            <p><strong>STEP 4:</strong>Obtain the Application/Post UTME form at the college or online: <a href="#">
+                    Click here</a></p>
+            <p><strong>STEP 5:</strong> Attend a scheduled screening (exam and interview) at the college’s main campus.
+            </p>
+            <p><strong>STEP 6: </strong>Check your email regularly for admission updates.</p>
+        </div>
+        <div class="Who">
+            <div>
+                <h1>Who Can Apply?</h1>
+                <p>Whether you are a student of Arts, Commercial, or Science, you are welcome to apply. Our programs are
+                    open to all disciplines!
+                    Additionally, applicants with Awaiting Results can also apply. Just ensure all required documents
+                    are completed before the end of your program.</p>
+            </div>
+        </div>
+
+        <div class="Frequent">
+            <h1>Frequently Asked Questions</h1>
+            <p>Is SQI deviating from its core ICT focus?</p>
+            <p>No! SQI is taking ICT where it belongs. The function of ICT is to empower other industries and should not
+                be standalone. Every industry today requires knowledge of ICT, and schools should no longer be
+                delivering any course without it. This is what SQI is pioneering. Our accredited Accountancy and
+                Business Administration courses integrate ICT.</p>
+        </div>
+
+        <div class="Enquiry">
+            <h1>Enquiries</h1>
+            <p>Further clarification may be obtained via the admission office.</p>
+            <p>Call/WhatsApp:<strong> 09062819993</strong></p>
+        </div>
+
+        <div class="StandOut">
+            <div>
+                <h1>Why SQI Stands Out?</h1>
+                <h4>Easy Admission into 200L (Direct Entry)</h4>
+                <p>Direct Entry to 200 Level: Secure direct entry into the 200 level of any university of your choice.
+                </p>
+                <h4>Practical Learning</h4>
+                <p>Benefit from our 80% practical-based curriculum, designed to ensure you gain real-world skills.</p>
+                <h4>Industry-Ready Graduates</h4>
+                <p>Our graduates are highly sought after, with many securing remote jobs even before completing their
+                    programs.</p>
+                <h4>State-of-the-Art Facilities</h4>
+                <p>Experience learning in a world-class environment with seasoned lecturers and certified instructors.
+                </p>
+            </div>
+        </div>
+        <div class="Admission">
+            <div>
+                <h1>2025/2026 Admission</h1>
+                <h4>Admission is ongoing!</h4>
+                <p>6pplications are invited from eligible candidates into the full-time National Diploma Programmes of
+                    SQI College of ICT for the 2025/2026 academic session.</p>
+
+                <p>All prospective candidates who sat for the 2025 UTME exams and scored a minimum of 120 but are yet to
+                    gain admission for the 2025/2025 academic year are enjoined to apply immediately before the
+                    admission closes.</p>
+            </div>
+        </div>
+        <div class="back">
+            <!-- <div class="pic1"></div>
+     <div class="pic2"></div>
+     <div class="pic3"></div> -->
+            <img src="https://sqi.edu.ng/wp-content/uploads/2025/03/online-university-65.png" alt="" width="40%">
+            <div>
+                <h1>Join hundreds of students learning at SQI. Your Path to Success Begins Here</h1>
+            </div>
+        </div>
+
+        <div></div>
+</body>
+
+</html>
